@@ -72,7 +72,8 @@ pull request ──► unit tests ──► evals/run.py --mode replay ──►
                                    └─ score below thresholds.json → fail
 ```
 
-A weekly workflow re-runs the cases against the live model to catch drift in the provider's model. Rationale:
+A weekly workflow re-runs the cases against the live model to catch drift in the provider's model. It runs only when
+the `ANTHROPIC_API_KEY` repository secret is set and skips otherwise. Rationale:
 [docs/decisions/0001](docs/decisions/0001-recorded-responses-in-ci.md).
 
 ## Starting a new service
