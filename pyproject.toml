@@ -3,6 +3,8 @@ name = "llm-service-starter"
 version = "0.1.0"
 description = "Starter for LLM-backed services: redaction, tracing, business rules in code, and a recorded-response evaluation gate"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [
     { name = "kinhdx", email = "kinhdx@gmail.com" }
 ]
